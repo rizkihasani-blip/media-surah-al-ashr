@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Media Belajar Surah Al-’Ashr</title>
+<meta name="claude:search" content="Media belajar Al-Qur’an Hadis untuk Surah Al-’Ashr: teks, arti, dan tajwid, kuis, Think Pair Share tentang pesan pokok, Value Clarification Technique tentang menghargai waktu, serta latihan talaqqi dan drill dengan lembar pengamatan guru. Mirip media belajar interaktif satu halaman untuk MI/SD.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Lexend:wght@400;500;600;700&display=swap">
+<style>
+:root{--navy:#0b2a5b;--sky:#dcebff;--bg:#fff;--surface:#f4f8ff;--text:#0f2142;--muted:#51648a;--line:#d5e2f7;--accent:#1f6feb;--ok:#0d7a4f;--err:#b3261e;--on:#fff;--hl:#e6f0ff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--navy:#8ebcff;--sky:#16305f;--bg:#0a1730;--surface:#102349;--text:#e8f0ff;--muted:#a3b6dc;--line:#24407a;--accent:#6aa5ff;--ok:#5fd6a0;--err:#ff9b94;--on:#0a1730;--hl:#1b3a73;color-scheme:dark}}
+:root[data-theme="dark"]{--navy:#8ebcff;--sky:#16305f;--bg:#0a1730;--surface:#102349;--text:#e8f0ff;--muted:#a3b6dc;--line:#24407a;--accent:#6aa5ff;--ok:#5fd6a0;--err:#ff9b94;--on:#0a1730;--hl:#1b3a73;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.05rem/1.65 Lexend,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px}
+header{background:var(--bg);border-bottom:1px solid var(--line);padding:14px 0}
+h1{margin:0;font-size:clamp(1.4rem,4vw,2rem);color:var(--navy)}h2{font-size:1.1rem;color:var(--navy);margin:18px 0 6px}
+.hint{color:var(--muted);font-size:.9rem}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5;display:flex;gap:8px;overflow-x:auto;padding:10px 18px;border-bottom:1px solid var(--line)}
+nav button,.chip{border:1.5px solid var(--line);background:var(--bg);color:var(--text);border-radius:999px;padding:7px 16px;font:500 .9rem Lexend,sans-serif;cursor:pointer;white-space:nowrap}
+nav button[aria-selected="true"]{background:var(--navy);color:var(--on);border-color:var(--navy)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+section{display:none;padding:16px 0 40px}section.on{display:block}
+.btn{border:0;border-radius:10px;padding:11px 18px;font:600 .95rem Lexend,sans-serif;cursor:pointer;background:var(--navy);color:var(--on);margin:8px 8px 0 0}.btn.alt{background:var(--sky);color:var(--navy)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;margin:10px 0}
+.ar{font:400 clamp(1.8rem,6vw,2.6rem)/2.1 Amiri,"Noto Naskh Arabic","Traditional Arabic",serif;direction:rtl;text-align:right;margin:0}
+.arb{font-size:1.5rem;font-family:Amiri,"Noto Naskh Arabic",serif}
+textarea,input,select{width:100%;padding:11px 13px;border:1.5px solid var(--line);border-radius:10px;font:inherit;background:var(--bg);color:var(--text)}
+input[type=radio],input[type=checkbox]{width:auto}
+label{display:block;font-weight:500;font-size:.92rem;margin:12px 0 4px}
+.opt{display:flex;gap:10px;align-items:flex-start;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0;font-weight:400;cursor:pointer;background:var(--bg)}
+.opt.good{border-color:var(--ok);background:var(--hl)}.opt.bad{border-color:var(--err)}
+.msg{min-height:1.3em;font-size:.92rem;margin:8px 0;color:var(--err)}.msg.ok{color:var(--ok)}
+.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.92rem;min-width:520px}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-weight:500}
+.seg{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}.seg .ar{flex:1;min-width:200px}
+details summary{cursor:pointer;color:var(--accent);font-weight:500}
+footer{padding:20px 0;color:var(--muted);font-size:.85rem}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1>Surah Al-’Ashr</h1><div class="hint">Media belajar Al-Qur’an Hadis</div>
+<label for="nm">Nama kamu (nama depan saja)</label><input id="nm" maxlength="30" autocomplete="off"></div></header>
+<nav id="nav" role="tablist"></nav>
+<main class="wrap">
+<section id="mat"></section>
+<section id="kuis"></section>
+<section id="tps"></section>
+<section id="vct"></section>
+<section id="tal"></section>
+</main>
+<footer class="wrap">Jawaban tidak dikirim ke mana pun. Salin ringkasan lalu tunjukkan atau kirim ke gurumu. Guru perlu memeriksa tajwid dan terjemahan dengan mushaf yang dipakai di kelas.</footer>
+<script>
+(function(){
+'use strict';
+const $=s=>document.querySelector(s);
+const TABS=[['mat','Materi'],['kuis','Kuis (TP 1–2)'],['tps','Think Pair Share (TP 3)'],['vct','VCT (TP 4)'],['tal','Talaqqi (TP 5)']];
+const AYAT=[
+ {ar:'وَالْعَصْرِۙ',id:'Demi masa.'},
+ {ar:'اِنَّ الْاِنْسَانَ لَفِيْ خُسْرٍۙ',id:'Sungguh, manusia berada dalam kerugian,'},
+ {ar:'اِلَّا الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ وَتَوَاصَوْا بِالْحَقِّ ەۙ وَتَوَاصَوْا بِالصَّبْرِ',id:'kecuali orang-orang yang beriman dan mengerjakan kebajikan serta saling menasihati untuk kebenaran dan saling menasihati untuk kesabaran.'}];
+const TAJ=[['الْعَصْرِ','Alif lam qamariyah','ال bertemu huruf ع, lam dibaca jelas.'],['اِنَّ','Ghunnah','Nun bertasydid, dibaca dengung.'],['الْاِنْسَانَ','Alif lam qamariyah dan ikhfa’ haqiqi','ال bertemu hamzah dibaca jelas. Nun sukun bertemu س dibaca samar dengan dengung.'],['لَفِيْ','Mad thabi’i','Ya sukun setelah kasrah dibaca dua harakat.'],['اٰمَنُوْا','Mad badal','Hamzah diikuti huruf mad, dibaca dua harakat.'],['الصّٰلِحٰتِ','Alif lam syamsiyah dan mad thabi’i','Lam ال melebur ke ص. Alif kecil dibaca dua harakat.'],['بِالْحَقِّ','Alif lam qamariyah','ال bertemu huruf ح, lam dibaca jelas.'],['بِالصَّبْرِ','Alif lam syamsiyah','Lam ال melebur ke ص.']];
+const TP=['TP 1 (kognitif): mengidentifikasi hukum bacaan tajwid dalam Surah Al-’Ashr.','TP 2 (kognitif): menjelaskan arti Surah Al-’Ashr.','TP 3 (kognitif): mengidentifikasi pesan pokok Surah Al-’Ashr (TPS).','TP 4 (afektif): menunjukkan sikap menghargai waktu dan disiplin (VCT).','TP 5 (psikomotorik): membaca Surah Al-’Ashr dengan lancar dan sesuai tajwid (talaqqi dan drill).'];
+const QS=[
+ {tp:1,q:'Kata اِنَّ mengandung hukum bacaan…',o:['Ghunnah','Qalqalah','Mad badal'],a:0,e:'Nun bertasydid dibaca dengung (ghunnah).'},
+ {tp:1,q:'Kata الْعَصْرِ mengandung hukum bacaan…',o:['Alif lam syamsiyah','Alif lam qamariyah','Mad badal'],a:1,e:'ال bertemu ع, huruf qamariyah, jadi lam dibaca jelas.'},
+ {tp:1,q:'Kata اٰمَنُوْا dibaca panjang dua harakat karena hukum…',o:['Mad badal','Ghunnah','Alif lam qamariyah'],a:0,e:'Hamzah diikuti huruf mad disebut mad badal.'},
+ {tp:2,q:'Arti وَالْعَصْرِ adalah…',o:['Demi malam','Demi masa','Demi pagi'],a:1,e:'Allah bersumpah dengan masa atau waktu.'},
+ {tp:2,q:'Menurut ayat 2, manusia berada dalam…',o:['Kerugian','Kebahagiaan','Kebingungan'],a:0,e:'Ayat 2: sungguh, manusia berada dalam kerugian.'},
+ {tp:2,q:'Yang dikecualikan dari kerugian adalah orang yang…',o:['Kaya dan terkenal','Beriman, beramal saleh, dan saling menasihati','Pandai berhitung'],a:1,e:'Ayat 3 menyebut empat hal: iman, amal saleh, saling menasihati dalam kebenaran dan kesabaran.'}];
+const PESAN=['Waktu sangat berharga dan harus dimanfaatkan','Manusia merugi jika menyia-nyiakan waktu','Orang selamat jika beriman dan beramal saleh','Saling menasihati dalam kebenaran dan kesabaran'];
+const SEG=[AYAT[0].ar,AYAT[1].ar,'اِلَّا الَّذِيْنَ اٰمَنُوْا','وَعَمِلُوا الصّٰلِحٰتِ','وَتَوَاصَوْا بِالْحَقِّ','وَتَوَاصَوْا بِالصَّبْرِ'];
+const nama=()=>$('#nm').value.trim()||'(tanpa nama)';
+const need=(st,ks)=>ks.some(k=>!String(st[k]==null?'':st[k]).trim())?'Lengkapi isian dulu.':'';
+function box(el,text){const ta=document.createElement('textarea'),b=document.createElement('button'),m=document.createElement('span');ta.readOnly=true;ta.rows=7;ta.value=text;b.className='btn alt';b.type='button';b.textContent='Salin';m.className='hint';
+ b.onclick=()=>{ta.select();(navigator.clipboard?navigator.clipboard.writeText(text):Promise.reject()).then(()=>{m.textContent='Tersalin.'},()=>{m.textContent='Teks sudah dipilih. Tekan Ctrl+C, atau tahan lalu pilih Salin.'})};el.append(ta,b,m)}
+function flow(el,steps,st,done){let i=0;(function go(){const s=steps[i];
+ el.innerHTML='<p class="hint">Tahap '+(i+1)+' dari '+steps.length+': '+s.l+'</p>'+s.h+'<p class="msg" role="alert"></p><button class="btn" type="button">'+(i<steps.length-1?'Lanjut':'Selesai')+'</button>';
+ el.querySelectorAll('[data-k]').forEach(x=>{const k=x.dataset.k;if(x.type==='radio'){x.checked=st[k]===x.value;x.onchange=()=>{st[k]=x.value}}else if(x.type==='checkbox'){x.checked=!!st[k+x.value];x.onchange=()=>{st[k+x.value]=x.checked}}else{x.value=st[k]||'';x.oninput=()=>{st[k]=x.value}}});
+ el.querySelector('.btn').onclick=()=>{const m=s.c?s.c():'';if(m){el.querySelector('.msg').textContent=m;return}if(i<steps.length-1){i++;go()}else done()}})()}
+const ta=(k,l)=>'<label>'+l+'<textarea rows="4" data-k="'+k+'"></textarea></label>';
+const rad=(k,o)=>o.map((x,j)=>'<label class="opt"><input type="radio" name="'+k+'" value="'+j+'" data-k="'+k+'">'+x+'</label>').join('');
+function finishBox(el,title,text,restart){el.innerHTML='<h2>'+title+'</h2><p>Salin ringkasan ini dan tunjukkan atau kirim ke gurumu.</p>';box(el,text);const r=document.createElement('button');r.className='btn';r.type='button';r.textContent='Ulangi';r.onclick=restart;el.append(r)}
+
+/* NAV */
+const nav=$('#nav');
+function show(id){TABS.forEach(t=>{$('#'+t[0]).classList.toggle('on',t[0]===id)});nav.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.t===id)))}
+TABS.forEach((t,i)=>{const b=document.createElement('button');b.type='button';b.dataset.t=t[0];b.textContent=t[1];b.setAttribute('role','tab');b.onclick=()=>show(t[0]);nav.append(b)});
+
+/* MATERI (TP 1–2) */
+$('#mat').innerHTML='<details class="card"><summary>Tujuan pembelajaran</summary><ul>'+TP.map(x=>'<li>'+x+'</li>').join('')+'</ul></details><h2>Teks, arti, dan bacaan</h2>'+
+ '<div class="card"><p class="ar" style="text-align:center">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</p></div>'+
+ AYAT.map((a,i)=>'<div class="card"><p class="hint">Ayat '+(i+1)+'</p><p class="ar">'+a.ar+'</p><p>'+a.id+'</p></div>').join('')+
+ '<h2>Hukum tajwid</h2><div class="tbl"><table><thead><tr><th>Kata</th><th>Hukum</th><th>Penjelasan</th></tr></thead><tbody>'+TAJ.map(t=>'<tr><td class="arb">'+t[0]+'</td><td>'+t[1]+'</td><td>'+t[2]+'</td></tr>').join('')+'</tbody></table></div>'+
+ '<p class="hint">Daftar ini contoh yang dibahas di kelas, bukan semua hukum bacaan.</p>';
+
+/* KUIS (TP 1–2) */
+let qi,qa,qr=0;const K=$('#kuis');
+function kuis(){qi=0;qa=[];qshow()}
+function qshow(){if(qi>=QS.length){const s=tp=>QS.filter((q,n)=>q.tp===tp&&qa[n]===q.a).length;
+  K.innerHTML='<h2>Hasil kuis</h2><div class="card"><p>TP 1 (tajwid): <b>'+s(1)+' dari 3</b></p><p>TP 2 (arti): <b>'+s(2)+' dari 3</b></p><p class="hint">Nilai ini hanya untuk pemahaman (kognitif). Sikap dan bacaan dinilai di tab lain.</p></div><button class="btn" type="button" id="ka">Main lagi</button>';$('#ka').onclick=kuis;return}
+ const q=QS[qi];K.innerHTML='<p class="hint">Soal '+(qi+1)+' dari '+QS.length+' (TP '+q.tp+')</p><h2>'+q.q+'</h2>'+q.o.map((o,j)=>'<button type="button" class="opt" data-j="'+j+'" style="width:100%;text-align:left;font:inherit;color:inherit">'+o+'</button>').join('')+'<p class="msg" id="qm"></p><div id="qn"></div>';
+ let done=false;K.querySelectorAll('.opt').forEach(b=>{b.onclick=()=>{if(done)return;done=true;const j=+b.dataset.j;qa[qi]=j;b.classList.add(j===q.a?'good':'bad');K.querySelectorAll('.opt')[q.a].classList.add('good');
+  $('#qm').className='msg '+(j===q.a?'ok':'');$('#qm').textContent=(j===q.a?'Benar. ':'Belum tepat. ')+q.e;
+  $('#qn').innerHTML='<button class="btn" type="button" id="qx">'+(qi<QS.length-1?'Lanjut':'Lihat hasil')+'</button>';$('#qx').onclick=()=>{qi++;qshow()}}})}
+kuis();
+
+/* TPS (TP 3) */
+function tps(){const st={},el=$('#tps');
+ const steps=[
+ {l:'Think',h:'<h2>Apa pesan pokok Surah Al-’Ashr?</h2><p class="hint">Baca arti surah, lalu pikirkan sendiri. Tulis dengan kata-katamu.</p>'+AYAT.map(a=>'<p class="hint">'+a.id+'</p>').join('')+ta('think','Jawaban sendiri'),c:()=>need(st,['think'])},
+ {l:'Pair',h:'<p class="hint">Jawabanmu sudah tersimpan. Sekarang diskusi dengan teman sebangku.</p><label>Nama temanmu<input data-k="pair" maxlength="30"></label>'+ta('partner','Jawaban temanmu')+ta('agreed','Jawaban yang kalian sepakati'),c:()=>need(st,['pair','partner','agreed'])},
+ {l:'Share',h:'<h2>Bagikan ke kelas</h2><p>Bacakan jawaban kesepakatan kalian. Lalu periksa: pesan mana yang sudah ada di jawabanmu?</p>'+PESAN.map((p,j)=>'<label class="opt"><input type="checkbox" data-k="chk" value="'+j+'">'+p+'</label>').join(''),c:()=>''}];
+ flow(el,steps,st,()=>finishBox(el,'Selesai: Think Pair Share','Think Pair Share: pesan pokok Surah Al-’Ashr (TP 3)\nNama: '+nama()+'\nJawaban sendiri: '+st.think+'\nPasangan: '+st.pair+'\nJawaban pasangan: '+st.partner+'\nJawaban kesepakatan: '+st.agreed+'\nPesan yang sudah ada: '+(PESAN.filter((p,j)=>st['chk'+j]).join('; ')||'belum ada'),tps))}
+tps();
+
+/* VCT (TP 4) */
+function vct(){const st={},el=$('#vct'),O=['Ikut bermain dulu, belajar nanti kalau sempat','Menolak ajakan dan belajar sesuai rencana','Belajar sebentar sampai selesai, lalu bermain setelahnya'];
+ const steps=[
+ {l:'Stimulus',h:'<h2>Kasus Rafi</h2><div class="card"><p>Rafi punya rencana belajar pukul 16.00. Temannya mengajak bermain bola sampai sore. Rafi ingin ikut, tetapi ia ingat tugas belum selesai.</p></div><p class="hint">Tidak ada jawaban benar atau salah. Gurumu akan membaca jawabanmu.</p>',c:()=>''},
+ {l:'Pilih sikap',h:'<h2>Jika kamu jadi Rafi, apa sikapmu?</h2>'+rad('sikap',O),c:()=>need(st,['sikap'])},
+ {l:'Alasan',h:ta('alasan','Mengapa kamu memilih sikap itu?'),c:()=>need(st,['alasan'])},
+ {l:'Diskusi dan klarifikasi',h:'<p class="hint">Dengarkan pilihan temanmu. Pikirkan: apa yang terjadi pada Rafi jika waktunya terus ditunda?</p>'+ta('pendapat','Pendapatmu setelah berdiskusi'),c:()=>need(st,['pendapat'])},
+ {l:'Refleksi',h:'<p class="hint">Ingat Surah Al-’Ashr: demi masa, manusia dalam kerugian kecuali yang beriman dan beramal saleh.</p>'+ta('refl','Kegiatan apa yang akan kamu lakukan tepat waktu mulai besok?'),c:()=>need(st,['refl'])}];
+ flow(el,steps,st,()=>finishBox(el,'Selesai: VCT','VCT: menghargai waktu dan disiplin (TP 4)\nNama: '+nama()+'\nSikap: '+O[+st.sikap]+'\nAlasan: '+st.alasan+'\nPendapat setelah diskusi: '+st.pendapat+'\nRefleksi: '+st.refl+'\n(Ditinjau guru; tidak ada nilai otomatis)',vct))}
+vct();
+
+/* TALAQQI (TP 5) */
+function tal(){const el=$('#tal'),cnt=SEG.map(()=>0),R={k:'',t:''};
+ const D={k:['Terbata-bata, banyak dibantu','Cukup lancar, beberapa kali berhenti','Lancar tanpa berhenti'],t:['Banyak kesalahan tajwid','Sebagian besar sesuai tajwid','Sesuai kaidah tajwid']};
+ el.innerHTML='<h2>Latihan talaqqi dan drill</h2><p class="hint">1) Dengarkan guru membaca satu potongan. 2) Tirukan. 3) Ulangi tiga kali, ketuk Sudah setiap kali mengulang.</p>'+
+ SEG.map((s,i)=>'<div class="card seg"><p class="ar">'+s+'</p><button type="button" class="chip" data-i="'+i+'">Sudah 0/3</button></div>').join('')+
+ '<details class="card"><summary>Lembar pengamatan guru (TP 5)</summary><label>Nama murid<input id="rn" maxlength="30"></label>'+
+ ['k','t'].map(k=>'<h2>'+(k==='k'?'Kelancaran':'Ketepatan tajwid')+'</h2>'+D[k].map((d,j)=>'<label class="opt"><input type="radio" name="r'+k+'" value="'+(j+1)+'" data-r="'+k+'">'+(j+1)+'. '+d+'</label>').join('')).join('')+
+ '<button class="btn" type="button" id="rh">Hitung nilai</button><p class="msg" id="rm" role="status"></p><div id="rb"></div></details>';
+ el.querySelectorAll('[data-i]').forEach(b=>{b.onclick=()=>{const i=+b.dataset.i;cnt[i]=Math.min(3,cnt[i]+1);b.textContent=cnt[i]>=3?'Selesai ✓':'Sudah '+cnt[i]+'/3'}});
+ el.querySelectorAll('[data-r]').forEach(x=>{x.onchange=()=>{R[x.dataset.r]=x.value}});
+ $('#rh').onclick=()=>{const m=$('#rm');if(!R.k||!R.t){m.className='msg';m.textContent='Pilih skor kelancaran dan tajwid dulu.';return}
+  const sk=Math.round((+R.k+ +R.t)/6*100),nm=$('#rn').value.trim()||'(tanpa nama)';m.className='msg ok';m.textContent='Nilai praktik: '+sk;
+  const rb=$('#rb');rb.innerHTML='';box(rb,'Pengamatan membaca Surah Al-’Ashr (TP 5)\nMurid: '+nm+'\nKelancaran: '+R.k+'/3 ('+D.k[R.k-1]+')\nTajwid: '+R.t+'/3 ('+D.t[R.t-1]+')\nNilai praktik: '+sk)}}
+tal();
+show('mat');
+})();
+</script>
+</body>
+</html>
